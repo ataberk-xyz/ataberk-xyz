@@ -34,6 +34,7 @@ Vulnerabilities I found and responsibly disclosed:
 
 | Package | Severity | Advisory |
 |---|---|---|
+| [Apple macOS](https://support.apple.com/en-us/150143) (`msdosfs` kernel driver) | Critical (9.8) | [CVE-2026-145378](https://nvd.nist.gov/vuln/detail/CVE-2026-145378) — negative-index OOB stack write via crafted long-filename entry (CWE-787) |
 | [Kata Containers](https://github.com/kata-containers/kata-containers) (`dragonball` VMM) | Medium (6.4) | [GHSA-ppr3-83x7-g97w](https://github.com/kata-containers/kata-containers/security/advisories/GHSA-ppr3-83x7-g97w) — guest-to-host escape via OOB write in virtio drivers (CWE-787) |
 | [Apple macOS](https://support.apple.com/en-us/149035) (`cd9660` kernel driver) | Medium (5.5) | [CVE-2026-84567](https://nvd.nist.gov/vuln/detail/CVE-2026-84567) — kernel panic via crafted disk image (CWE-191, integer underflow) |
 | [Apple macOS](https://support.apple.com/en-us/150143) (`fsck_msdos`) | Pending CVSS | [CVE-2026-145378](https://nvd.nist.gov/vuln/detail/CVE-2026-145378) — out-of-bounds write via crafted disk image (CWE-787) |
